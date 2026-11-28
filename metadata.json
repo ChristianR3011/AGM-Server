@@ -1,0 +1,6 @@
+{
+  "name": "AGM Server · Gestión Biomédica MFE",
+  "description": "Sistema modular con Arquitectura Micro-Frontend y Machine Learning para la gestión de inventarios de repuestos y control de mantenimiento de equipos médicos en AGM Server de Lima.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
