@@ -1,7 +1,6 @@
 import { useState, type FormEvent } from 'react';
 import { motion } from 'motion/react';
 import {
-  Activity,
   ArrowRight,
   Eye,
   EyeOff,
@@ -102,14 +101,14 @@ export default function AuthScreen({ authStatus, onAuthenticated, onStatusRefres
         transition={{ duration: 0.2, ease: [0.16, 1, 0.3, 1] }}
         className="w-full max-w-lg bg-white rounded-2xl border border-slate-200 p-8 sm:p-10"
       >
-        <div className="flex items-center justify-between gap-4 pb-6 mb-6 border-b border-slate-100">
-          <div className="flex items-center gap-2.5 text-sky-700">
-            <Activity className="w-5 h-5 shrink-0" />
-            <span className="text-base font-semibold tracking-tight text-slate-900 whitespace-nowrap">
-              AGM Server
-            </span>
-          </div>
-          <span className="text-xs text-slate-500 whitespace-nowrap">Lima, Perú</span>
+        <div className="flex flex-col items-center justify-center pb-6 mb-6 border-b border-slate-100">
+          <img
+            src="/assets/aistudio/image_4127f7ca.png"
+            alt="AGM Server SAC"
+            referrerPolicy="no-referrer"
+            className="h-24 sm:h-28 w-auto max-w-full object-contain"
+          />
+          <span className="mt-2 text-xs text-slate-500 whitespace-nowrap">Lima, Perú</span>
         </div>
 
         {needsBootstrap ? (

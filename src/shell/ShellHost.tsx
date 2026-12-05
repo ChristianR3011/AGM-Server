@@ -1,7 +1,6 @@
 import { Suspense, useEffect, useMemo, useState } from 'react';
 import { AnimatePresence, motion } from 'motion/react';
 import {
-  Activity,
   BarChart3,
   BrainCircuit,
   ClipboardList,
@@ -173,13 +172,15 @@ export default function ShellHost() {
         }`}
       >
         <div className="px-5 py-5 border-b border-white/10">
-          <div className="flex items-center gap-2.5 text-sky-400">
-            <Activity className={`w-5 h-5 shrink-0 ${isAdmin ? 'text-sky-400' : 'text-teal-400'}`} />
-            <span className="text-base font-semibold tracking-tight text-white whitespace-nowrap">
-              AGM Server
-            </span>
+          <div className="bg-white rounded-xl px-3 py-2 inline-flex items-center justify-center w-full">
+            <img
+              src="/assets/aistudio/image_4127f7ca.png"
+              alt="AGM Server SAC"
+              referrerPolicy="no-referrer"
+              className="h-10 w-auto object-contain"
+            />
           </div>
-          <p className="mt-1.5 text-xs text-slate-400">
+          <p className="mt-2.5 text-xs text-slate-400">
             {isAdmin ? 'Panel Administrador' : 'Panel Trabajador · Taller'}
           </p>
 
@@ -259,8 +260,15 @@ export default function ShellHost() {
               transition={{ duration: 0.18, ease: [0.16, 1, 0.3, 1] }}
               className="relative w-72 max-w-full bg-slate-950 text-slate-100 flex flex-col z-10"
             >
-              <div className="px-5 py-4 border-b border-white/10 flex items-center justify-between">
-                <span className="font-semibold text-white">AGM Server</span>
+              <div className="px-5 py-4 border-b border-white/10 flex items-center justify-between gap-3">
+                <div className="bg-white rounded-lg px-2.5 py-1.5 inline-flex items-center">
+                  <img
+                    src="/assets/aistudio/image_4127f7ca.png"
+                    alt="AGM Server SAC"
+                    referrerPolicy="no-referrer"
+                    className="h-8 w-auto object-contain"
+                  />
+                </div>
                 <button
                   type="button"
                   onClick={() => setMobileMenuOpen(false)}
@@ -320,8 +328,16 @@ export default function ShellHost() {
             >
               <Menu className="w-5 h-5" />
             </button>
-            <div className="text-sm text-slate-500 flex items-center gap-2 truncate">
-              <span className="font-semibold text-slate-900 whitespace-nowrap">AGM Server</span>
+            <div className="text-sm text-slate-500 flex items-center gap-2.5 truncate">
+              <img
+                src="/assets/aistudio/image_4127f7ca.png"
+                alt="AGM Server SAC"
+                referrerPolicy="no-referrer"
+                className="h-7 w-auto object-contain shrink-0 lg:hidden"
+              />
+              <span className="hidden lg:inline font-semibold text-slate-900 whitespace-nowrap">
+                AGM Server SAC
+              </span>
               <span aria-hidden="true">/</span>
               <span className="truncate font-medium text-slate-700">{activeModule?.title}</span>
             </div>
